@@ -1,0 +1,914 @@
+
+@media screen and (max-width: 900px) {
+  
+  /* Main Container */
+  .main-container {
+    width: 95% !important;
+    margin: 20px auto !important;
+  }
+
+  /* Navigation */
+  .navbar {
+    padding: 0 20px !important;
+    height: auto !important;
+    min-height: 80px !important;
+    flex-wrap: wrap !important;
+    position: static !important;
+  }
+ #navbar{
+  position: static !important;
+}
+
+  .logo {
+    width: 140px !important;
+    margin: 10px 0 !important;
+  }
+
+  .menu {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin-top: 15px !important;
+  }
+
+  .menu li a {
+    padding: 10px 15px !important;
+    font-size: 12px !important;
+    border-right: 1px solid #e3e3e3 !important;
+  }
+
+  .menu li:last-child a {
+    border-right: none !important;
+  }
+
+  /* Hero Section */
+  .hero {
+    height: 400px !important;
+    padding: 15px !important;
+  }
+
+  /* Welcome Text */
+  .text {
+    padding: 0 20px !important;
+  }
+
+  .text h3 {
+    font-size: 28px !important;
+  }
+
+  .text h2 {
+    font-size: 32px !important;
+    letter-spacing: 4px !important;
+  }
+
+  .text p {
+    font-size: 12px !important;
+    margin: 0 40px !important;
+  }
+
+  /* Section Features */
+  .section {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 30px !important;
+    margin: 50px 20px !important;
+    justify-items: center !important;
+  }
+
+  .section-1, .section-2, .section-3, .section-4 {
+    width: 100% !important;
+    max-width: 300px !important;
+  }
+
+  .section-img {
+    height: 70px !important;
+    width: 70px !important;
+    margin: 0 auto !important;
+  }
+
+  .section-4 img {
+    margin-left: 0 !important;
+  }
+
+  .section h4 {
+    font-size: 16px !important;
+    letter-spacing: 2px !important;
+    text-align: center !important;
+  }
+
+  .section p {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin: 10px !important;
+  }
+
+  /* Buttons */
+  .find-us {
+    position: static !important;
+    display: block !important;
+    margin: 30px auto !important;
+    left: auto !important;
+    bottom: auto !important;
+  }
+
+  /* Tradition Section */
+  .tradition {
+    display: block !important;
+    margin-top: 60px !important;
+    text-align: center !important;
+  }
+  #special-text{
+       margin-left: 10px !important;
+  }
+  #special-text #P{
+    margin-left: 20px !important;
+    width: 30px !important;
+    height: 30px !important;
+  }
+  .chef {
+    margin-bottom: 40px !important;
+  }
+  .section-4 #move-img{
+    margin-left: 95px !important;
+  }
+  .chef-img {
+    width: 100% !important;
+    max-width: 400px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .tradition-info {
+    padding: 0 20px !important;
+  }
+
+  .tradition-info h3 {
+    font-size: 28px !important;
+  }
+
+  .tradition-info h2 {
+    font-size: 32px !important;
+    letter-spacing: 4px !important;
+  }
+
+  .tradition-info h6,
+  .tradition-info p {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+  }
+  .items-count{
+    text-align: center !important;
+  }
+
+  .find-us-now {
+    position: static !important;
+    display: block !important;
+    margin: 20px auto !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* Customer Review */
+  .customer-review {
+    margin-top: 60px !important;
+    padding: 0 30px !important;
+  }
+
+  .customer-review h4 {
+    font-size: 16px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .customer-review p {
+    margin: 30px 0 40px 0 !important;
+    font-size: 14px !important;
+  }
+
+  .customer-review h3 {
+    font-size: 28px !important;
+  }
+
+  /* Invitation */
+  .invitation {
+    height: 200px !important;
+    margin: 0 10px !important;
+  }
+
+  .invitation h3 {
+    font-size: 22px !important;
+    letter-spacing: 2px !important;
+    margin-left: 10% !important;
+    margin-right: 10% !important;
+  }
+
+  .more-info {
+    position: static !important;
+    display: block !important;
+    margin: 20px auto !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* Food Section */
+  .food-section {
+    display: block !important;
+    max-width: 90% !important;
+    margin: 60px auto !important;
+  }
+
+  .food-section1 {
+    display: block !important;
+  }
+
+  .food-image {
+    width: 100% !important;
+    max-width: 400px !important;
+    height: 300px !important;
+    position: static !important;
+    right: auto !important;
+    margin: 0 auto 30px auto !important;
+    text-align: center !important;
+  }
+
+  .food-image img.section-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+
+  .food-table {
+    padding: 0 !important;
+  }
+
+  .food-table table {
+    width: 100% !important;
+  }
+
+  .food-table h4 {
+    font-size: 18px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .food-table td.price {
+    font-size: 1.3rem !important;
+    top: auto !important;
+    position: static !important;
+  }
+
+  /* Gallery Section */
+  .gallery-section {
+    display: block !important;
+    margin: 60px 20px !important;
+  }
+
+  .image-section {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+    margin: 40px 0 !important;
+  }
+
+  .image-section img {
+    height: 200px !important;
+  }
+
+  .detail-section {
+    margin-bottom: 40px !important;
+  }
+
+  .detail-section h3 {
+    font-size: 22px !important;
+    letter-spacing: 2px !important;
+    margin: 0 20px 20px 20px !important;
+  }
+
+  .detail-section h6,
+  .detail-section p {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+  }
+
+  /* Contact/Local Section */
+  .local-section {
+    display: block !important;
+    margin: 60px 20px !important;
+    text-align: center !important;
+  }
+
+  .local-image {
+    margin-bottom: 40px !important;
+  }
+
+  .local-image img {
+    width: 100% !important;
+    max-width: 500px !important;
+    height: auto !important;
+  }
+
+  .phone {
+    position: static !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+   
+   
+  }
+  .phone h3{
+    margin-right: 50px;
+  }
+
+  .contact-info {
+    flex-direction: column !important;
+    gap: 20px !important;
+    align-items: center !important;
+    margin-bottom: 50px !important;
+  }
+
+  .divider {
+    width: 60% !important;
+    height: 2px !important;
+  }
+  .useful-info{
+    position:  relative !important;
+  }
+  .useful-info h3{
+    position: absolute !important;
+    top: -30px !important;
+   
+  }
+  
+  /* User Info Form */
+  .user-info {
+    padding: 100px 30px !important;
+  }
+
+  .user-info h3 {
+    font-size: 22px !important;
+    letter-spacing: 2px !important;
+  
+  }
+
+  .user-info p {
+    margin-left: 50px !important;
+    margin-right: 50px !important;
+  }
+
+  .user-info input[type="text"],
+  .user-info textarea.message {
+    width: 85% !important;
+  }
+
+  .message-btn {
+    position: static !important;
+    display: block !important;
+    margin: 20px auto !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* Footer */
+  .footer {
+    height: auto !important;
+    padding: 40px 20px !important;
+  }
+
+  .footer-lists {
+  
+     display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 25px !important;
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+
+  .footer-box {
+    position: relative !important;
+    top: 0 !important;
+    margin-top: 30px !important;
+  }
+  .mission{
+     margin-top: 90px;
+  }
+  .food-section1,
+.food-section2 {
+  display: block !important;
+}
+}
+
+@media screen and (max-width: 600px) {
+
+  .main-container {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+
+  .navbar {
+    padding: 15px !important;
+    height: auto !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    position: static !important;
+  }
+ #navbar{
+  position: static !important;
+}
+  .logo {
+    width: 120px !important;
+    margin: 10px 0 !important;
+  }
+
+  .menu {
+    flex-direction: column !important;
+    width: 100% !important;
+    margin-top: 15px !important;
+    text-align: center !important;
+  }
+
+  .menu li {
+    width: 100% !important;
+    height: auto !important;
+    border-bottom: 1px solid #e3e3e3 !important;
+  }
+
+  .menu li a {
+    padding: 15px !important;
+    font-size: 14px !important;
+    border-right: none !important;
+    width: 100% !important;
+    text-align: center !important;
+    display: block !important;
+  }
+
+  .menu li:last-child {
+    border-bottom: none !important;
+  }
+
+
+  .hero {
+    height: 250px !important;
+    padding: 10px !important;
+  }
+
+
+  .text h3 {
+    font-size: 20px !important;
+  }
+
+  .text h2 {
+    font-size: 24px !important;
+    letter-spacing: 2px !important;
+    line-height: 1.2 !important;
+  }
+
+  .text p {
+    font-size: 11px !important;
+    margin: 0 20px !important;
+  }
+
+  /* Section Features */
+  .section {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    margin: 40px 15px !important;
+  }
+
+  .section-1, .section-2, .section-3, .section-4 {
+    width: 100% !important;
+    max-width: 250px !important;
+    margin: 0 auto !important;
+  }
+
+  .section-img {
+    height: 60px !important;
+    width: 60px !important;
+  }
+
+  .section h4 {
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .section p {
+    font-size: 12px !important;
+    margin: 10px 15px !important;
+  }
+
+  /* Buttons - Global Mobile Fix */
+  .find-us, .find-us-now, .more-info, .message-btn {
+    position: static !important;
+    display: block !important;
+    margin: 20px auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    top: auto !important;
+    transform: none !important;
+    padding: 12px 20px !important;
+    font-size: 12px !important;
+  }
+
+  /* Tradition Section */
+  .tradition {
+    margin-top: 40px !important;
+  }
+
+  .chef-img {
+    width: 100% !important;
+    max-width: 300px !important;
+  }
+
+  .tradition-info h3 {
+    font-size: 20px !important;
+  }
+
+  .tradition-info h2 {
+    font-size: 24px !important;
+    letter-spacing: 2px !important;
+  }
+
+  .tradition-info h6,
+  .tradition-info p {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+    font-size: 12px !important;
+  }
+
+  .bird-img {
+    width: 25px !important;
+  }
+
+  /* Customer Review */
+  .customer-review {
+    padding: 0 20px !important;
+    margin-top: 40px !important;
+  }
+
+  .customer-review h4 {
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .customer-review p {
+    margin: 20px 0 30px 0 !important;
+    font-size: 13px !important;
+  }
+
+  .customer-review h3 {
+    font-size: 20px !important;
+  }
+
+  .quotes {
+    width: 30px !important;
+    height: auto !important;
+  }
+
+  /* Invitation */
+  .invitation {
+    height: 300px !important;
+    margin: 0 5px !important;
+  }
+
+  .invitation h3 {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+    margin-left: 5% !important;
+    margin-right: 5% !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Food Section */
+  .food-section {
+    max-width: 95% !important;
+    margin: 40px auto !important;
+  }
+
+  .food-image {
+    max-width: 300px !important;
+    height: 250px !important;
+  }
+
+  .food-table h4 {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .food-table p {
+    font-size: 11px !important;
+  }
+
+  .food-table td.price {
+    font-size: 1.1rem !important;
+  }
+
+  .menu-divider {
+    width: 100% !important;
+    margin: 20px auto !important;
+  }
+
+  /* Gallery Section */
+  .gallery-section {
+    margin: 40px 15px !important;
+  }
+
+  .image-section {
+    grid-template-columns: 1fr !important;
+    gap: 15px !important;
+    margin: 30px 0 !important;
+  }
+
+  .image-section img {
+    height: 200px !important;
+    border: 4px solid #f8f8f8 !important;
+  }
+
+  #image-section2 {
+    margin-left: 0 !important;
+    margin-bottom: 30px !important;
+  }
+
+  #detail-section2 {
+    margin-right: 0 !important;
+  }
+
+  .detail-section h3 {
+    font-size: 18px !important;
+    letter-spacing: 1px !important;
+    margin: 0 15px 15px 15px !important;
+  }
+
+  .detail-section h6,
+  .detail-section p {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+    font-size: 12px !important;
+  }
+
+  /* Cook Section */
+  .cook {
+    flex-direction: column !important;
+    margin: 30px 15px !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .cook-image {
+    width: 200px !important;
+    height: 200px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .kevin {
+    width: 100% !important;
+  }
+
+  .kevin h4 {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+    text-align: center !important;
+  }
+
+  .kevin .subtitle {
+    text-align: center !important;
+    font-size: 14px !important;
+  }
+
+  .cook-line {
+    width: 50% !important;
+    margin: 10px auto !important;
+  }
+
+  .kevin h6,
+  .kevin p {
+    text-align: center !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+    font-size: 12px !important;
+  }
+
+  /* Contact Section */
+  .local-section {
+    margin: 40px 15px !important;
+  }
+
+  .local-image img {
+    width: 100% !important;
+    max-width: 350px !important;
+  }
+
+  .phone h3 {
+    font-size: 18px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .contact-info p {
+    max-width: 250px !important;
+    font-size: 12px !important;
+  }
+
+  .contact-links h4 {
+    font-size: 13px !important;
+  }
+
+  /* Accordion */
+  .accordion {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+  }
+
+  .accordion-header {
+    padding: 12px 0 !important;
+    font-size: 13px !important;
+  }
+
+  .accordion-text {
+    font-size: 11px !important;
+    padding-right: 15px !important;
+  }
+
+  /* User Info Form */
+  .user-info {
+    padding: 60px 15px !important;
+  }
+
+  .user-info h3 {
+    font-size: 18px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .user-info p {
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+    font-size: 12px !important;
+  }
+
+  .user-info input[type="text"],
+  .user-info textarea.message {
+    width: 95% !important;
+    padding: 10px 15px !important;
+    font-size: 12px !important;
+  }
+
+  .user-info textarea.message {
+    height: 80px !important;
+  }
+
+  /* Items Count */
+  .items-count {
+    flex-direction: column !important;
+    gap: 25px !important;
+    padding: 40px 15px !important;
+  }
+
+  .item-count-img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .items-count h1 {
+    font-size: 30px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .items-count p {
+    font-size: 12px !important;
+  }
+
+  #five-six {
+    margin-left: 0 !important;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 30px 15px !important;
+  }
+
+  .footer h4 {
+    font-size: 14px !important;
+    letter-spacing: 1px !important;
+    text-align: center !important;
+    margin-left: 0 !important;
+  }
+
+  .footer-lists {
+    margin-left: 0 !important;
+    text-align: center !important;
+  }
+
+  .footer-links,
+  .more-footer-links {
+    list-style: none !important;
+    padding-left: 0 !important;
+  }
+
+  .footer-links a,
+  .more-footer-links a {
+    font-size: 13px !important;
+  }
+
+  .footer-box {
+    height: 50px !important;
+    font-size: 11px !important;
+  }
+
+  .footer-box p {
+    margin-top: 15px !important;
+  }
+
+  /* Mission Section */
+  .mission {
+    grid-template-columns: 1fr !important;
+    width: 90% !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    bottom: 50px !important;
+    padding: 15px !important;
+  }
+
+  .mission-images {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+  }
+
+  .mission-text h3 {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+    text-align: center !important;
+  }
+
+  .mission-text p {
+    font-size: 12px !important;
+    text-align: center !important;
+  }
+
+  /* Main Sweet */
+  .main-sweet {
+    padding: 30px 15px !important;
+  }
+
+  .main-sweet h2 {
+    font-size: 24px !important;
+    letter-spacing: 2px !important;
+  }
+
+  /* Contact Kevin */
+  .contact-kevin {
+    width: 95% !important;
+    padding: 15px !important;
+  }
+
+  .contact-kevin blockquote {
+    font-size: 16px !important;
+    line-height: 20px !important;
+  }
+
+  .cook-icons i {
+    font-size: 12px !important;
+    padding: 8px 10px !important;
+  }
+
+  /* Tradition Text */
+  .tradition-text {
+    flex-direction: column !important;
+    margin: 20px 15px !important;
+    font-size: 12px !important;
+    text-align: center !important;
+  }
+
+  #special-text {
+    left: 0 !important;
+  }
+
+  #boundary-text {
+    right: 0 !important;
+  }
+
+  /* Success Message */
+  .success-message {
+    right: 50% !important;
+    transform: translateX(50%) !important;
+    font-size: 11px !important;
+  }
+
+  /* Input Icons */
+  .input-icon.cancel-icon {
+    right: 15px !important;
+    top: 12px !important;
+  }
+
+  #global-loading-icon {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+
+  /* Useful Info */
+  .useful-info h3 {
+    font-size: 18px !important;
+    letter-spacing: 1px !important;
+    text-align: center !important;
+    margin: 0 15px !important;
+  }
+  .food-section1,
+.food-section2 {
+  display: block !important;
+}
+}
